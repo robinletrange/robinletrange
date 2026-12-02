@@ -19,7 +19,7 @@ Mes projets couvrent plusieurs domaines : électronique numérique, systèmes em
 | **Infrastructure** | Linux, Windows, Proxmox, Docker, virtualisation, Nginx |
 | **Bases de données et API** | SQL, MySQL, Entity Framework, API REST, MQTT |
 | **Automatisation et supervision** | CoDeSys, PCVue, GTC, protocoles industriels |
-| **Communication et contrôle** | DMX512, Art-Net, MIDI, Modbus, communications série |
+| **Communication et contrôle** | DMX512, Art-Net, MIDI, communications série |
 
 ## Projets techniques
 
@@ -36,7 +36,7 @@ Développement d'une carte électronique intégrant des capteurs et un système 
 
 **Robot suiveur de ligne**
 
-Conception et programmation d'un robot autonome dans le cadre des Rencontres Robotiques des BUT GEII.
+Étude et programmation d'un robot autonome dans le cadre des Rencontres Robotiques des BUT1 GEII.
 
 - Exploitation de capteurs et traitement des mesures.
 - Développement du programme de commande.
@@ -49,7 +49,7 @@ Résultat : 2e place sur 31 équipes.
 
 **Solution de contrôle d'accès**
 
-Participation au développement d'une solution complète de contrôle d'accès, associant logiciel, bases de données, équipements électroniques et automates.
+Développement d'une solution complète de contrôle d'accès, associant logiciel, bases de données, lecteurs de badges et automates.
 
 - Développement backend en C# / .NET.
 - Conception d'API et gestion des données SQL.
@@ -60,7 +60,7 @@ Participation au développement d'une solution complète de contrôle d'accès, 
 
 **Pivodax Console — Contrôle DMX et audio**
 
-Développement d'une application de contrôle en C# avec Avalonia UI.
+Développement d'une application de contrôle en C# avec Avalonia UI. *(En cours)*
 
 - Interface de contrôle et de supervision.
 - Communication avec un équipement DMX via RS485.
@@ -89,7 +89,7 @@ Conception et exploitation d'une infrastructure informatique virtualisée et seg
 
 **Alternant — Automatisation, électronique et informatique**
 
-*Depuis septembre 2025*
+*Septembre 2025 – Aout 2026*
 
 Participation aux projets techniques du service, avec une activité couvrant l'automatisation, les systèmes électroniques et le développement informatique.
 
@@ -140,10 +140,6 @@ Parcours Électronique et Systèmes Embarqués (ESE) — 2023 à 2026
 **Langages**
 
 C · C++ · C# · Python · JavaScript · SQL
-
-**En cours d'apprentissage**
-
-Rust · Kotlin · Développement sur microcontrôleurs STM32
 
 **Environnements et outils**
 
